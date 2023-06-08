@@ -9,77 +9,71 @@ During this brainstorming session, each member of our new team shared their pref
 ***
 
 # **Week 2**
-***
 
 _March 27th - April 2nd_
 
 
-
-
-### **Week 3**
 ***
+
+# **Week 3**
 
 _April 3rd - April 9th_
 
 
-
-
-### **Week 4**
 ***
+
+# **Week 4**
 
 _April 10th - April 16th_
 
 
-
-### **Week 5**
 ***
+
+# **Week 5**
 
 _April 17th - April 23th_
 
 
-
-
-### **Week 6**
 ***
+
+# **Week 6**
 
 _April 24th - April 30th_
 
 
-
-
-### **Week 7**
 ***
+
+# **Week 7**
 
 _May 1st - May 7th_
 
 
-
-
-### **Week 8**
 ***
+
+# **Week 8**
 
 _May 8th - May 14th_
 
 
-
-
-### **Week 9**
 ***
+
+# **Week 9**
 
 _May 15th - May 21st_
 
 
-
-
-### **Week 10**
 ***
+
+# **Week 10**
 
 _May 22nd - May 28th_
 
 
-
-
-### **Week 11**
 ***
 
+# **Week 11**
+
 _May 29th - June 4th_
+
+
+***
