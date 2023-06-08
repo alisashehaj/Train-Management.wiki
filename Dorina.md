@@ -41,7 +41,7 @@ Administrator: Administrators would have complete control over the entire system
 
 Employee: Employee role provides workers with comprehensive capabilities. Employees can access and modify their personal information, submit time-off requests, view their work hours and earnings, explore available projects for contribution, and participate in relevant training programs. This role empowers employees to efficiently manage their information, schedule, and professional development within the train management system.
 
-Passenger: Passengers can utilize a range of features to enhance their travel experience. This includes accessing real-time train schedules and updates, purchasing tickets online, checking seat availability, reserving seats or compartments, and receiving notifications regarding delays or changes in train status. The system ensures a seamless and user-friendly experience for passengers, empowering them with information and tools to make their train journeys more efficient and enjoyable.
+Passenger: Passengers can access real-time train schedules, online ticket purchase, seat availability checks, seat reservations, and timely notifications for delays or changes. It offers a user-friendly experience, empowering passengers with information and tools to make their train journeys efficient and enjoyable.
 
 Together with Alisa and Iva, we embarked on an online search for potential layouts to initiate the project development. Among the various options we encountered, there were a few layouts that appeared to be highly suitable. After careful consideration, we unanimously selected one particular layout that stood out as superior compared to the others.
 
