@@ -1,4 +1,4 @@
-### **Week 1**
+# **Week 1**
 ***
 
 _March 20th - March 26th_
@@ -13,6 +13,7 @@ During this brainstorming session, each member of our new team shared their pref
 ***
 
 _March 27th - April 2nd_
+
 
 
 
