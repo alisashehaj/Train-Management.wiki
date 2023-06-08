@@ -12,7 +12,24 @@ During this brainstorming session, each member of our new team shared their pref
 
 _March 27th - April 2nd_
 
+Throughout the week, we engaged in brainstorming sessions to generate project ideas, and various suggestions surfaced from different group members. The options proposed were:
 
+* Intelligent Traffic Management System
+
+* Public Transportation Route Optimization
+
+* Smart Parking Solution
+
+* Sustainable Transportation Planning
+
+* Train management system
+
+We had discussions to determine the most fitting topic for our project. Initially, there were different opinions, leading to some confusion. Personally, I leaned towards creating a hotel management system based on my previous experience in a similar field. However, after thorough deliberation, we collectively agreed that developing a train management system would be the most suitable project for us. The entire group displayed optimism towards this decision.
+
+Finally, we arrived at a consensus regarding the technology stack to be utilized:
+
+HTML, CSS, and JavaScript for frontend development
+PHP for the backend part.
 ***
 
 # **Week 3**
