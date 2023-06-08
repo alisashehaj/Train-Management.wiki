@@ -46,3 +46,8 @@ Passenger: Passengers can access real-time train schedules, online ticket purcha
 Together with Alisa and Iva, we embarked on an online search for potential layouts to initiate the project development. Among the various options we encountered, there were a few layouts that appeared to be highly suitable. After careful consideration, we unanimously selected one particular layout that stood out as superior compared to the others.
 
 
+# Week4
+
+**April 10th - April 16**
+
+During this week, We assigned some tasks regarding documentation of the project. Everyone had his specific task. Personally, I worked on this sections:
