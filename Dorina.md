@@ -15,9 +15,13 @@ In this collaborative brainstorming session, each member of our newly-formed tea
 During this week, as we delved into brainstorming project ideas, several suggestions emerged from different members of the group. The proposed options included:
 
 1-Intelligent Traffic Management System
+
 2-Public Transportation Route Optimization
+
 3-Smart Parking Solution
+
 4-Sustainable Transportation Planning
+
 5-Train management system 
 
 We engaged in discussions to determine the most suitable topic for our project. Initially, there were differing opinions, causing a moment of confusion. Personally, I was more inclined towards creating a hotel management system due to my prior experience in a similar field. However, after extensive deliberation, we collectively concluded that developing a train management system would be the most suitable project for us. The entire group showed optimism about this choice.
