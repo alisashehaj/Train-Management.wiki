@@ -8,12 +8,11 @@ In the first week of the course, we started our journey and learned about the co
 During this brainstorming session, each member of our new team shared their preferences for the technology they were most comfortable with. Our aim was to understand each other's strengths and find the technology that would be the best fit for efficiently completing our project
 
 
-**
 
-
-### **Week 1**
+### **Week 2**
 ***
 
-_March 20th - March 26th_
+_March 27th - April 2nd_
+
 
 
