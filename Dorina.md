@@ -8,7 +8,7 @@ During the first week, we embarked on our course journey and were introduced to 
 
 In this collaborative brainstorming session, each member of our newly-formed team eagerly expressed their personal preference regarding the technological domain they felt most at ease with. The objective was to establish a cohesive understanding of our collective strengths and identify the optimal technology that would enable us to effectively execute our project.
 
-#Week2
+# Week2
 
 **March 27th - April 2nd**
 
