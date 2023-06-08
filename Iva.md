@@ -28,8 +28,8 @@ We had discussions to determine the most fitting topic for our project. Initiall
 
 Finally, we arrived at a consensus regarding the technology stack to be utilized:
 
-HTML, CSS, and JavaScript for frontend development
-PHP for the backend part.
+* HTML, CSS, and JavaScript for frontend development PHP for the backend part.
+
 ***
 
 # **Week 3**
