@@ -51,3 +51,15 @@ Together with Alisa and Iva, we embarked on an online search for potential layou
 **April 10th - April 16**
 
 During this week, We assigned some tasks regarding documentation of the project. Everyone had his specific task. Personally, I worked on this sections:
+
+
+# Week5
+**April 17th - April 23th**
+
+During this week, my main focus was working on the admin panel for the train management system. I made modifications to the frontend template we had found earlier to align it with the project requirements. This involved changing and substituting some icons. I dedicated my time to improving the frontend, ensuring the necessary adjustments were made. Additionally, I evaluated the user interface as a whole, aiming to enhance its usability and visual appeal. To make the admin panel accessible and visually pleasing across different devices, I incorporated responsive design elements. My objective was to create a user-friendly interface, simplifying the future process of connecting with the database in the upcoming weeks.
+# Week6
+# Week7
+# Week8
+# Week9
+# Week10
+# Week11
