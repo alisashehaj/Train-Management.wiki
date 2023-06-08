@@ -1,7 +1,7 @@
 # **Week 1**
 
 _March 20th - March 26th_
-
+ 
 In the first week of the course, we started our journey and learned about the complexities of the curriculum. We also got to meet the people who would be on our team. Given our lack of prior collaboration experience, we initiated an extensive discussion to explore the various technological alternatives available for the project's development.
 
 During this brainstorming session, each member of our new team shared their preferences for the technology they were most comfortable with. Our aim was to understand each other's strengths and find the technology that would be the best fit for efficiently completing our project
@@ -36,6 +36,15 @@ Finally, we arrived at a consensus regarding the technology stack to be utilized
 
 _April 3rd - April 9th_
 
+During the third week of our project, our primary focus revolved around the development of our train management system. A critical aspect we addressed was the establishment of distinct user roles within the system. After extensive deliberation and discussions, we unanimously agreed on the inclusion of three types of users:
+
+* Administrator: The administrator role holds complete control over the entire system, encompassing responsibilities such as managing users, configuring system settings, handling financial management, and accessing sensitive company information.
+
+* Employee: Employees are empowered with comprehensive capabilities within the system. They can access and modify their personal information, submit time-off requests, view work hours and earnings, explore available projects for contribution, and participate in relevant training programs. This role enables employees to efficiently manage their information, schedules, and professional development within the train management system.
+
+* Passenger: Passengers benefit from various features that enhance their travel experience. They can access real-time train schedules and updates, purchase tickets online, check seat availability, reserve seats or compartments, and receive notifications regarding delays or changes in train status. The system ensures a seamless and user-friendly experience for passengers, equipping them with information and tools to make their train journeys more efficient and enjoyable.
+
+In collaboration with Alisa and Iva, we conducted thorough research online to find suitable layouts to initiate the project development. Among the plethora of options we explored, we carefully considered multiple layouts. Ultimately, we reached a unanimous decision and selected one specific layout that stood out as exceptionally superior compared to the others.
 
 ***
 
