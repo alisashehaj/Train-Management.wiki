@@ -52,6 +52,10 @@ Together with Alisa and Iva, we embarked on an online search for potential layou
 
 During this week, We assigned some tasks regarding documentation of the project. Everyone had his specific task. Personally, I worked on this sections:
 
+Section 3.1 ( Functional Requirements)
+Section 3.2 ( Non-Functional Requirements)
+Section 3.2.1.5 ( Security)
+
 
 # Week5
 **April 17th - April 23th**
@@ -62,6 +66,7 @@ During this week, my main focus was working on the admin panel for the train man
 # Week6
 
 **April 24th - April 30th**
+
 
 
 # Week7
