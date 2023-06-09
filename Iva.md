@@ -79,15 +79,17 @@ Furthermore, I assessed the overall user interface to improve its usability and 
 
 _April 24th - April 30th_
 
-*  Employee profile avatar
+I've created some PHP scripts to manage employee profiles. These scripts handle tasks like updating profile pictures and passwords, managing profile information, viewing train details, and handling train tickets. They make things easier and more efficient for users. For the next 3 weeks I will be working with them.
+
+*  _**Employee profile avatar**_
 
 This PHP code handles profile picture and password updates in an employee panel. It starts by checking if the profile picture update button is clicked, then updates the picture in the database. Similarly, it checks if the password update button is clicked and updates the password accordingly. The code also includes HTML markup for displaying the form to update the profile picture.
 
-*  Employee profile password
+*  _**Employee profile password**_
 
 This code is a PHP script for a profile page that allows users to change their password. It includes functionality to update the password in the database and displays success or error messages using the SweetAlert library. The page structure and necessary JavaScript libraries are also included.
 
-*  Employee profile update
+*  _**Employee profile update**_
 
 This PHP code handles the update functionality for an employee profile. It starts by checking the login status and processing the form submission. It updates the employee profile in the database and displays success or error messages. The HTML part contains a form to update the profile with pre-filled fields.
 
@@ -98,17 +100,17 @@ This PHP code handles the update functionality for an employee profile. It start
 _May 1st - May 7th_
 
 
-*  Employee profile 
+*  _**Employee profile **_
 
 This PHP code retrieves and displays the details of a logged-in employee. It includes the necessary files, fetches the employee's information from the database, and renders it on the HTML page. The displayed information includes the employee's profile picture, name, username, mobile number, and department. The code also includes JavaScript libraries for additional functionality and customization.
 
-*  Employee tickets 
+*  _**Employee tickets **_
 
 This code is a PHP script that manages train tickets. It starts by checking the login status of the user, then retrieves the user's session and includes necessary files. It also handles the deletion of train details if a "del" parameter is present in the URL. 
 The HTML part of the code displays a table of ticket information, including passenger details, train number, departure, arrival, fare, and payment code. It also provides options to manage or delete tickets. JavaScript libraries are included for additional functionality, such as data tables.
 Overall, this code enables the management of train tickets, including displaying, deleting, and performing other actions on the tickets.
 
-*  Employee update passenger
+*  _**Employee update passenger**_
 
 This PHP code handles passenger sign-up and profile updates. It includes the necessary files, retrieves form input, updates the database, and displays success or error messages. The HTML markup renders a form pre-filled with existing passenger information. JavaScript alerts are used for user feedback.
 
@@ -119,15 +121,15 @@ This PHP code handles passenger sign-up and profile updates. It includes the nec
 
 _May 8th - May 14th_
 
-*  Employee update train
+*  _**Employee update train**_
 
 This PHP code manages the update of train information. It starts a session, includes necessary files, checks for login status, and retrieves the employee ID. If the form is submitted to update the train details, it retrieves the input values and updates the corresponding database record. Success or error messages are displayed using JavaScript alerts. The HTML markup displays a form with pre-filled train information.
 
-*  Employee view password
+*  _**Employee view password**_
 
 The given code is a PHP script that handles passenger sign-up and updates their account information. It retrieves form data, updates the corresponding database record, and displays success or error messages using JavaScript alerts. The code also includes HTML markup for the user interface, such as navigation, sidebar, and a table to display passenger details.
 
-*  Employee view train
+*  _**Employee view train**_
 
 The provided code is a PHP script that displays train details. It starts by starting a session and including necessary files for configuration and login checks. It retrieves the ID of the logged-in user from the session. The code then includes HTML markup for the user interface, such as navigation, sidebar, and a table to display train details. It retrieves the details of a specific train using the provided ID, and loops through the results to display the train information in the table. There is also an option to print the train details using the JavaScript print function. The code ends with the inclusion of necessary JavaScript libraries and scripts.
 
