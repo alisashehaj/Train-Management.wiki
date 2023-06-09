@@ -1,8 +1,8 @@
 Here's the work done by Alisa over the weeks.
 
 ### 
-#*Week 1*
- **March 20th - March 26th**
+# *Week 1*
+March 20th - March 26th
 
 In the first week, we began our journey in the course and received an introduction to the complexities of the curriculum. At the same time, we had the chance to get to know the individuals who would form our team. Since we had no previous experience working together, we initiated a thorough discussion to explore the different technological options available for developing the project.
 
