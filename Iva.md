@@ -59,6 +59,7 @@ _April 10th - April 16th_
 
 _April 17th - April 23th_
 
+My primary focus for the week was centered on developing the employee panel for the train management system. I adjusted the existing frontend template to meet the project requirements. This required altering to enhance the frontend and guaranteeing that all necessary adjustments were executed. Furthermore, I assessed the overall user interface to improve its usability and visual appeal. The employee panel was made accessible and visually appealing on various platforms by incorporating responsive design elements. My main objective was creating an interface that is simple and intuitive, enabling users to easily access important information and complete upcoming tasks without hassle.
 
 ***
 
