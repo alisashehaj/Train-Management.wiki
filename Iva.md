@@ -100,11 +100,11 @@ This PHP code handles the update functionality for an employee profile. It start
 _May 1st - May 7th_
 
 
-*  _**Employee profile **_
+*  _**Employee profile**_
 
 This PHP code retrieves and displays the details of a logged-in employee. It includes the necessary files, fetches the employee's information from the database, and renders it on the HTML page. The displayed information includes the employee's profile picture, name, username, mobile number, and department. The code also includes JavaScript libraries for additional functionality and customization.
 
-*  _**Employee tickets **_
+*  _**Employee tickets**_
 
 This code is a PHP script that manages train tickets. It starts by checking the login status of the user, then retrieves the user's session and includes necessary files. It also handles the deletion of train details if a "del" parameter is present in the URL. 
 The HTML part of the code displays a table of ticket information, including passenger details, train number, departure, arrival, fare, and payment code. It also provides options to manage or delete tickets. JavaScript libraries are included for additional functionality, such as data tables.
