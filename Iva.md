@@ -54,10 +54,13 @@ _April 10th - April 16th_
 
 During this week, we distributed tasks related to the project documentation. Each team member was assigned specific responsibilities. Personally, I focused on the following sections:
 
-Section 3.1 (Functional Requirements)
-Section 3.2 (Non-Functional Requirements)
-Section 3.2.1.4 (Dependability)
-Section 3.2.2 (Organizational Requirements)
+* Section 3.1 (Functional Requirements)
+
+* Section 3.2 (Non-Functional Requirements)
+
+* Section 3.2.1.4 (Dependability)
+
+* Section 3.2.2 (Organizational Requirements)
 
 
 ***
