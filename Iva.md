@@ -147,7 +147,15 @@ _May 15th - May 21st_
 
 _May 22nd - May 28th_
 
+Throughout the week, my main priority was completing various diagrams. 
 
+* 8 Activity Diagrams
+
+* Sequence Diagrams
+
+* DFD 0 & DFD 1
+
+Furthermore, I made final adjustments to both the documentation section of the project and the Employee panel. Once all tasks were completed, I proceeded to upload my work to the work draft document.
 ***
 
 # **Week 11**
