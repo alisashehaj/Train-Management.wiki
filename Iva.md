@@ -155,7 +155,8 @@ Throughout the week, my main priority was completing various diagrams.
 
 * DFD 0 & DFD 1
 
-Furthermore, I made final adjustments to both the documentation section of the project and the Employee panel. Once all tasks were completed, I proceeded to upload my work to the work draft document.
+Furthermore, I made final adjustments to both the documentation section of the project and the Employee panel. 
+
 ***
 
 # **Week 11**
