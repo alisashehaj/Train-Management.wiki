@@ -140,6 +140,7 @@ The provided code is a PHP script that displays train details. It starts by star
 
 _May 15th - May 21st_
 
+During the course of the week we were assigned to complete some diagrams , my primary focus revolved around accomplishing activity diagrams, including 8 of them. 
 
 ***
 
