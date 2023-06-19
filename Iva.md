@@ -150,8 +150,6 @@ _May 22nd - May 28th_
 
 Throughout the week, my main priority was completing various diagrams. 
 
-* 8 Activity Diagrams
-
 * Sequence Diagrams
 
 * DFD 0 & DFD 1
