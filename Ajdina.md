@@ -39,7 +39,9 @@ April 3rd - April 9th
 *During this week our main aim and goal were to develop the train management system. One of the crucial steps that we took was defining the actors, the users within the system. After discussing with each other and researching what actors should a management system have, also bearing in mind our abilities to create a system on different levels. We decided to make 3 actors/users who will be able to cooperate with each other.
 
 Admin(administrator): the user that will have a complete over the entire system. The responsibilities of the admin include managing users, configuring the system, handling the financial aspects of the system, also accessing sensitive company information.
+
 Employee: This role provides workers with comprehensive capabilities. Employees can access and modify personal information, request time off, view work and earnings, explore different projects to contribute and participate in relevant training programs. This role gives employees the power to manage in an efficient way their information, schedule, and professional development within the system created.
+
 Passenger: This user benefits from various features that enhance their travel experience. Passengers can access the real-time train timetable(schedule), buy tickets, check seats, reserve seats, etc. The passenger will be notified in case of delays or a change in the time schedule. The interface for this actor will be friendly, so customer satisfaction can be increased.
 
 The research was made for the interfaces and layout best to be used in order to initiate the project development. Also, another area of research was the train market to see what features the project needed and how much the project itself was needed in the market system.
@@ -69,11 +71,13 @@ April 24th - April 30th
 
 
 *During this week I worked with the PHP scripts of 3 classes, 2 of the admin and 1 of the employee
-> **Admin add employee**
+* **Admin add employee**
 Through this code, the admin adds an employee to the system or database. Through this code, the input is gathered, information about the employees is, and the validation of the input data is ensured to meet certain criteria by checking the presence of required fields, and data storage where once the input is validated and the feedback and response.
-> **Admin manage employee**
+
+* **Admin manage employee**
 This refers to the functionality or code related to the administration and management of employee data in a system. This function involves different actions such as adding, editing, deleting, and viewing employee information. The admin will get an employee list where details of each employee are included, add employees, edit employees, delete employee buttons; view employee details.  
-> **Employee view account**
+
+* **Employee view account**
 Employees view their own information panel. they see their personal information, employment details, salary and compensation, time and hours worked, and performance and reviews.
 
 # *Week 7*
@@ -82,11 +86,13 @@ May 1st - May 7th
 
 
 *This week I worked with one employee class and the last admin class
-**Admin update employee**
+* **Admin update employee**
 This functionality enables authorized administration to modify multiple employee records within the system. Administrators gain access through authentication and authorization mechanisms. Various employee details such as names, contact information, job titles, departments, and supervisors can be updated. Confirmation messages are displayed upon successful updates, while error messages help address any issues that may arise.
-**Admin view employee**
+
+* **Admin view employee**
 This functionality grants authorized administrators the ability to access and view employee information within the system. Administrators are authenticated and authorized to ensure secure access to this sensitive data. They can access a list or search interface that displays employee records, including details such as names, contact information, job titles, departments, and other relevant information. This functionality provides administrators with a comprehensive overview of employee data, allowing them to access individual employee profiles and gather information necessary for managerial, administrative, or decision-making purposes.
-**Employee confirms password reset**
+
+* **Employee confirms password reset**
 When an employee confirms a password reset, they initiate the process by requesting a password reset through the system's "forgot password" functionality. They enter a new password that meets the system's criteria, confirm it, and submit the changes. Upon successful submission, the system confirms the password reset and displays a message informing the employee that their password has been reset. The employee can now log in with the new password for future access.
 
 
@@ -99,6 +105,7 @@ May 8th - May 14th
 *This week I worked with 
 **Employee view account**
 Employee view account functionality allows employees to access and review their personal account information within a system or application. By logging in with their credentials, employees gain access to a secure area where they can view and manage their account details. This includes personal information like name, contact information, address, and date of birth. They can also access employment-related information such as job title, department, start date, employee ID, and any other pertinent details. Additionally, employees may be able to review their salary and compensation details, time and attendance records, benefits and perks, performance evaluations, training and development history, and other relevant information pertaining to their employment.
+
 **Employee pending pwd reset**
 When an employee is in a "pending password reset" state, it indicates that they have initiated the process to reset their password within the system. Typically, this occurs when the employee requests a password reset through the system's "forgot password" functionality. After the request is made, the system generates a password reset email or notification and sends it to the employee's registered email address. Until the employee follows the instructions in the email and confirms the password reset by setting a new password, their account remains in the "pending password reset" state. Once the employee successfully completes the password reset process by entering a new password and confirming it, their account transitions to an active state, and they can log in using the new password for future access.
 
