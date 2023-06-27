@@ -64,36 +64,94 @@ Section 3.2.1.5 ( Security)
 
 During this week, my main focus was working on the admin panel for the train management system. I made modifications to the frontend template we had found earlier to align it with the project requirements. This involved changing and substituting some icons. I dedicated my time to improving the frontend, ensuring the necessary adjustments were made. Additionally, I evaluated the user interface as a whole, aiming to enhance its usability and visual appeal. To make the admin panel accessible and visually pleasing across different devices, I incorporated responsive design elements. My objective was to create a user-friendly interface, simplifying the future process of connecting with the database in the upcoming weeks.
 
+# **Week 6**
 
-# Week6
+_April 24th - April 30th_
 
-**April 24th - April 30th**
+I've created PHP scripts to manage passenger profiles, including tasks like updating profile information, handling train details, and managing train tickets. These scripts improve efficiency and ease of use for users. I will be working with them for the next three weeks to further enhance their functionality.
 
-EMP Add Pax-The provided PHP code is responsible for handling passenger sign-up on the server side. It captures form data submitted by users, performs data validation, inserts the data into a database table using prepared statements to prevent SQL injection, and displays success or error messages using the Sweet Alert library. The HTML code represents the user interface for creating a passenger profile, including input fields for the required information. Overall, the code ensures secure and organized management of passenger sign-up processes.
+*  _**EMP Add Pax**_
 
-EMP Add Train-This PHP code is used to add a new train to a system. It starts by initializing the session and including necessary configuration files and a login check. The code retrieves the logged-in employee's ID from the session. If the "add_train" form is submitted, it captures the input values for the train's name, route, current location, destination, departure time, train number, fare, and number of passengers. It then prepares an SQL query to insert this data into the "orrs_train" table using prepared statements to prevent SQL injection. After executing the query, it displays success or error messages using the SweetAlert library. The code also contains HTML markup for the train details form and other page elements such as navigation, sidebar, and footer. JavaScript is included to enhance the user experience and provide functionality like displaying alerts and handling form submission.
+The provided PHP code is responsible for handling passenger sign-up on the server side. It captures form data submitted by users, performs data validation, inserts the data into a database table using prepared statements to prevent SQL injection, and displays success or error messages using the Sweet Alert library. The HTML code represents the user interface for creating a passenger profile, including input fields for the required information. Overall, the code ensures secure and organized management of passenger sign-up processes.
 
-EMPApproved Ticket-This PHP code sets up a web page that displays a table of approved train tickets. It includes necessary files, checks user login status, and allows ticket deletion. The page layout includes a header, navigation bar, sidebar, and footer. The table is populated with ticket details retrieved from the database. The code also includes JavaScript libraries for enhanced functionality and displays success or failure messages using JavaScript alerts. Overall, it provides a user interface to view and manage approved train tickets.
+*  _**EMP Add Train**_
 
-EMP Confirm Tickets-This PHP code manages the approval of train ticket checkouts. It verifies user authentication, updates the confirmation status of a ticket in the database, and displays success or failure messages. The code also populates a form with ticket details and allows the user to select an approval status. JavaScript is used to show alerts.
+This PHP code is used to add a new train to a system. It starts by initializing the session and including necessary configuration files and a login check. The code retrieves the logged-in employee's ID from the session. If the "add_train" form is submitted, it captures the input values for the train's name, route, current location, destination, departure time, train number, fare, and number of passengers. It then prepares an SQL query to insert this data into the "orrs_train" table using prepared statements to prevent SQL injection. After executing the query, it displays success or error messages using the SweetAlert library. The code also contains HTML markup for the train details form and other page elements such as navigation, sidebar, and footer. JavaScript is included to enhance the user experience and provide functionality like displaying alerts and handling form submission.
 
-Emp Dashboard-User authentication and session management.HTML markup for the layout, including navigation and sidebar. Widgets showing statistics like the number of passengers, trains, booked tickets, and pending tickets. Tables displaying train information and passenger reservations, populated with data from the database. JavaScript libraries and scripts for various functionalities.
+*  _**EMPApproved Ticket**_
 
+This PHP code sets up a web page that displays a table of approved train tickets. It includes necessary files, checks user login status, and allows ticket deletion. The page layout includes a header, navigation bar, sidebar, and footer. The table is populated with ticket details retrieved from the database. The code also includes JavaScript libraries for enhanced functionality and displays success or failure messages using JavaScript alerts. Overall, it provides a user interface to view and manage approved train tickets.
 
+***
 
-Emp Login-The provided code is a server-side PHP script that handles the login functionality for employees in a web application. It retrieves the email and password entered in a login form, encrypts the password for security, and checks for a matching record in a database table. If the login is successful, the employee's ID is stored in a session variable, and they are redirected to the dashboard. If the login fails, an error message is displayed. The code also includes HTML markup for the login form and includes JavaScript libraries for form validation and UI enhancements.
+# **Week 7**
 
-Emp Logout-The provided code is a PHP script that handles the logout functionality for employees in a web application. It starts the session, unsets and destroys the session variable storing the employee ID, and then redirects the user to the employee login page. The "header" function is used to set the location header for the redirect, and the "exit" function is called to terminate the script execution immediately. This code ensures that the user is logged out by clearing the session data and redirecting them to the login page.
-
-Emp menage Pax-This PHP script manages the functionality to view and manage passenger details in a web application. It starts by initializing the session and checking the user's login status. The script allows the deletion of passenger records and displays a table with passenger details fetched from the database. Each row represents a passenger record and includes columns for name, contact information, address, and email. The page provides options to update, delete, and view passenger records. Overall, this script enables employees to efficiently manage passenger information in a user-friendly interface.
-
-Emp menage Train-The code provided is a PHP script that manages train details in a web application. It starts by initializing a session and includes necessary files for configuration and login check. If a "del" parameter is set in the URL, it deletes a train record from the database. The rest of the code is HTML markup for the user interface, including navigation, sidebar, page content, and a table displaying train details fetched from the database. It also includes JavaScript code for displaying success or failure alerts and utilizes various libraries for UI components and data tables.
-
-Emp Pending Ticket-The PHP script manages pending train ticket approvals. It handles session initialization, login checks, and ticket deletion. The HTML part creates a table displaying pending tickets, with passenger and train details. JavaScript libraries are included for enhanced functionality. It appears to be part of a train ticketing system for employee use.
+_May 1st - May 7th_
 
 
-# Week7
-# Week8
-# Week9
-# Week10
-# Week11
+*  _**EMP Confirm Tickets**_
+
+This PHP code manages the approval of train ticket checkouts. It verifies user authentication, updates the confirmation status of a ticket in the database, and displays success or failure messages. The code also populates a form with ticket details and allows the user to select an approval status. JavaScript is used to show alerts.
+
+*  _**Emp Dashboard**_
+
+User authentication and session management.HTML markup for the layout, including navigation and sidebar. Widgets showing statistics like the number of passengers, trains, booked tickets, and pending tickets. Tables displaying train information and passenger reservations, populated with data from the database. JavaScript libraries and scripts for various functionalities.
+
+*  _**Emp Login**_
+
+The provided code is a server-side PHP script that handles the login functionality for employees in a web application. It retrieves the email and password entered in a login form, encrypts the password for security, and checks for a matching record in a database table. If the login is successful, the employee's ID is stored in a session variable, and they are redirected to the dashboard. If the login fails, an error message is displayed. The code also includes HTML markup for the login form and includes JavaScript libraries for form validation and UI enhancements.
+
+***
+
+# **Week 8**
+
+_May 8th - May 14th_
+
+*  _**Emp Logout**_
+
+The provided code is a PHP script that handles the logout functionality for employees in a web application. It starts the session, unsets and destroys the session variable storing the employee ID, and then redirects the user to the employee login page. The "header" function is used to set the location header for the redirect, and the "exit" function is called to terminate the script execution immediately. This code ensures that the user is logged out by clearing the session data and redirecting them to the login page.
+
+*  _**Emp menage Pax**_
+
+This PHP script manages the functionality to view and manage passenger details in a web application. It starts by initializing the session and checking the user's login status. The script allows the deletion of passenger records and displays a table with passenger details fetched from the database. Each row represents a passenger record and includes columns for name, contact information, address, and email. The page provides options to update, delete, and view passenger records. Overall, this script enables employees to efficiently manage passenger information in a user-friendly interface.
+
+*  _**Emp menage Train**_
+
+The code provided is a PHP script that manages train details in a web application. It starts by initializing a session and includes necessary files for configuration and login check. If a "del" parameter is set in the URL, it deletes a train record from the database. The rest of the code is HTML markup for the user interface, including navigation, sidebar, page content, and a table displaying train details fetched from the database. It also includes JavaScript code for displaying success or failure alerts and utilizes various libraries for UI components and data tables.
+
+*  _**Emp Pending Ticket**_
+
+The PHP script manages pending train ticket approvals. It handles session initialization, login checks, and ticket deletion. The HTML part creates a table displaying pending tickets, with passenger and train details. JavaScript libraries are included for enhanced functionality. It appears to be part of a train ticketing system for employee use.
+
+
+***
+
+# **Week 9**
+
+_May 15th - May 21st_
+
+Throughout this week, our team was tasked with completing a set of diagrams to effectively document our project. Amidst this collective effort, my primary area of concentration revolved around the completion of object diagrams and 8 of activity diagrams.
+***
+
+# **Week 10**
+
+_May 22nd - May 28th_
+
+During the week, my primary focus revolved around finishing different diagrams: 
+
+* Sequence Diagrams
+
+* DFD 2
+
+Additionally, I dedicated time to fine-tuning the documentation section and the Employee panel as part of the project.
+
+***
+
+# **Week 11**
+
+_May 29th - June 4th_
+
+During the past week, my primary emphasis was on completing the development of the employee panel and finalizing the project documentation. I conducted a thorough review of the documentation, making essential adjustments to guarantee its accuracy and professionalism. The objective was to ensure that both the documentation and the panel were in their optimal condition before concluding the project.
+
+***
+
