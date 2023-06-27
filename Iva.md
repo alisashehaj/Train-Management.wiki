@@ -44,7 +44,7 @@ During the third week of our project, our primary focus revolved around the deve
 
 * Passenger: Passengers benefit from various features that enhance their travel experience. They can access real-time train schedules and updates, purchase tickets online, check seat availability, reserve seats or compartments, and receive notifications regarding delays or changes in train status. The system ensures a seamless and user-friendly experience for passengers, equipping them with information and tools to make their train journeys more efficient and enjoyable.
 
-In collaboration with Alisa and Dorina, we conducted thorough research online to find suitable layouts to initiate the project development. Among the plethora of options we explored, we carefully considered multiple layouts. Ultimately, we reached a unanimous decision and selected one specific layout that stood out as exceptionally superior compared to the others.
+In collaboration with Alisa and Dorina, we conducted thorough research online to find suitable layouts to initiate the project development. Among the plenty of options we explored, we carefully considered multiple layouts. Ultimately, we reached a unanimous decision and selected one specific layout that stood out as exceptionally superior compared to the others.
 
 ***
 
